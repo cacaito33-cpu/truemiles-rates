@@ -1,0 +1,22 @@
+{
+  "effectiveQuarter": "Q2 2026",
+  "source": "IFTA, Inc. tax-rate matrix (iftach.org)",
+  "updated": "2026-04-01",
+  "unit": "USD per gallon (diesel / special fuel)",
+  "note": "Verify against the official iftach.org matrix before filing. Oregon levies a weight-mile tax (0 IFTA fuel-tax rate). Canadian provinces not yet included.",
+  "diesel": {
+    "AL": 0.3100, "AZ": 0.2600, "AR": 0.2850, "CA": 0.9710, "CO": 0.3250,
+    "CT": 0.4890, "DE": 0.2200, "FL": 0.4097, "GA": 0.3730, "ID": 0.3200,
+    "IL": 0.7380, "IN": 0.6300, "IA": 0.3250, "KS": 0.2600, "KY": 0.2200,
+    "LA": 0.2000, "ME": 0.3120, "MD": 0.4675, "MA": 0.2400, "MI": 0.5240,
+    "MN": 0.3260, "MS": 0.2100, "MO": 0.2950, "MT": 0.2975, "NE": 0.3180,
+    "NV": 0.2700, "NH": 0.2220, "NJ": 0.5610, "NM": 0.2100, "NY": 0.3805,
+    "NC": 0.4100, "ND": 0.2300, "OH": 0.4700, "OK": 0.1900, "OR": 0.0000,
+    "PA": 0.7410, "RI": 0.4000, "SC": 0.2800, "SD": 0.2800, "TN": 0.2700,
+    "TX": 0.2000, "UT": 0.3790, "VT": 0.3100, "VA": 0.3270, "WA": 0.5840,
+    "WV": 0.3570, "WI": 0.3290, "WY": 0.2400
+  },
+  "surcharge": {
+    "IN": 0.6100, "KY": 0.1050, "VA": 0.1430
+  }
+}
