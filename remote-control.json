@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "updated": "2026-07-31",
+  "note": "Remote-control file for the TrueMiles app. The app fetches this on launch (and at most once per rates.refreshIntervalHours) to adjust behavior without an app-store release. Field reference in README.md.",
+  "status": {
+    "mode": "operational",
+    "message": ""
+  },
+  "appVersion": {
+    "minSupported": "1.0.0",
+    "latest": "1.0.0",
+    "updateUrl": ""
+  },
+  "rates": {
+    "effectiveQuarter": "Q2 2026",
+    "path": "ifta-rates.json",
+    "url": "https://raw.githubusercontent.com/cacaito33-cpu/truemiles-rates/main/ifta-rates.json",
+    "refreshIntervalHours": 24
+  },
+  "features": {
+    "surcharges": true,
+    "canadianProvinces": false
+  }
+}
